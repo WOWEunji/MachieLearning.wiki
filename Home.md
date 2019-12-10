@@ -10,11 +10,11 @@
 
 ```sudo apt update
 sudo apt install python3-dev python3-pip
-virtualenv --system-site-packages -p python3 tg
+virtualenv --system-site-packages -p python3 tensorflow-gpu
 ```
 3. Activate Environment
 ```
-source ./tg/bin/activate
+source ./tensorflow-gpu/bin/activate
 pip install --upgrade pip
 pip list
 ```
