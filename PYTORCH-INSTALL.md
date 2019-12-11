@@ -34,19 +34,21 @@
 
 
 9. jupyter install
+ 
+    ``` pip install jupyter ```
 
-   ``` pip install jupyter ```
 
 10. keras install
 
-   ```pip install keras```
+    ```pip install keras```
 
-11. virtual kernel linstall
 
-   ```pip install ipykernel```
+11. virtual kernel install
 
-   ``` python -m ipykernel install --user --name pytorch --display-name "pytorch"```
+    ```pip install ipykernel```
+ 
+    ``` python -m ipykernel install --user --name pytorch --display-name "pytorch"```
 
 12. numpy matplotlib pillow install
 
-   ``` pip isntall pillow matplotlib numpy```
+    ``` pip isntall pillow matplotlib numpy```
