@@ -51,10 +51,21 @@ pip list
    - Install development and runtime libraries (~4GB)
    ```
     sudo apt-get install --no-install-recommends cuda-10-0
-    sudo apt-get install --no-install-recommends libcudnn7=7.6.2.24-1+cuda10.0
-    sudo apt-get install --no-install-recommends libcudnn7=7.6.2.24-1+cuda10.0
-    sudo apt-get install --no-install-recommends libcudnn7-dev=7.6.2.24-1+cuda10.0
    ```
+   - Install CUPTI(CUDA Toolkit)
+   ```
+   sudo apt-get install libcupti-dev
+
+   echo 'export LD_LIBRARY_PATH=/usr/local/cuda/extras/CUPTI/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc
+
+   sudo apt install nvidia-cuda-toolkit
+
+   ```
+   - cuda version check
+   ```
+   nvcc -V
+   ```
+ 
    
    ```
    sudo apt-get install -y --no-install-recommends libnvinfer5=5.1.5-1+cuda10.0 libnvinfer-dev=5.1.5-1+cuda10.0
