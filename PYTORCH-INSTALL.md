@@ -31,3 +31,22 @@
    ```torch.__version__```
 
    ```torch.version.cuda```
+
+
+9. jupyter install
+
+``` pip install jupyter ```
+
+10. keras install
+
+```pip install keras```
+
+11. virtual kernel linstall
+
+```pip install ipykernel```
+
+``` python -m ipykernel install --user --name pytorch --display-name "pytorch"```
+
+12. numpy matplotlib pillow install
+
+``` pip isntall pillow matplotlib numpy```
