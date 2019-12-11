@@ -46,5 +46,45 @@ docker run --runtime=nvidia -it tensorflow/tensorflow:latest-gpu bash
 
 10. ufoym/deepo install
 
+```
 docker pull ufoym/deepo
 nvidia-docker run --rm ufoym/deepo nvidia-smi
+```
+
+11. repository setting
+
+```
+mkdir /docker/data
+```
+
+12. executing
+
+```
+nvidia-docker run -it \
+-p 6006:6006 \
+-p 2222:2222 \
+-h tf2 \
+--name tf2 \
+-v ~/docker:/data \
+ufoym/deepo bash
+```
+13. jupyter notebook
+
+docker pull ufoym/deepo:all-py36-jupyter
+
+mkdir /docker/data
+
+nvidia-docker run -it \
+-p 8888:8888 \
+-p 6006:6006 \
+-h tf2j \
+--name tf2j \
+-v ~/docker:/data \
+--ipc=host ufoym/deepo:all-py36-jupyter \
+jupyter notebook --no-browser \
+--ip=0.0.0.0 \
+--allow-root \
+--NotebookApp.token= --notebook-dir='/data'
+
+
+> referenc : https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/
