@@ -15,6 +15,9 @@ sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit\
 
 sudo apt-get install nvidia-docker2
 
+sudo apt-get install -y nvidia-docker2
+sudo pkill -SIGHUP dockerd
+
 sudo systemctl restart docker
 
 ```
@@ -40,3 +43,8 @@ docker run --runtime=nvidia -it --rm tensorflow/tensorflow:latest-gpu
 ```
 docker run --runtime=nvidia -it tensorflow/tensorflow:latest-gpu bash
 ```
+
+10. ufoym/deepo install
+
+docker pull ufoym/deepo
+nvidia-docker run --rm ufoym/deepo nvidia-smi
