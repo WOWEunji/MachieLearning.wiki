@@ -1,4 +1,4 @@
-1. AddPPa
+1. AddPPA
 ```
 sudo add-apt-repository ppa:webupd8team/atom
 ```
