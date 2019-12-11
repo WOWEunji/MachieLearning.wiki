@@ -87,4 +87,4 @@ jupyter notebook --no-browser \
 --NotebookApp.token= --notebook-dir='/data'
 
 
-> referenc : https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/
+> reference : https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/
