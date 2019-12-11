@@ -16,3 +16,25 @@ sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit
 sudo systemctl restart docker
 
 ```
+
+3. tensorflow docker image downlaod
+
+``` 
+docker pull tensorflow/tensorflow:latest-gpu-jupyter
+```
+
+4. docker gpu
+```
+docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi
+```
+
+5. gpu image example
+```
+docker run --runtime=nvidia -it --rm tensorflow/tensorflow:latest-gpu
+```
+
+6. latest tensorflow gpu image bash shell session start
+
+```
+docker run --runtime=nvidia -it tensorflow/tensorflow:latest-gpu bash
+```
