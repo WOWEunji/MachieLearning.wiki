@@ -52,3 +52,6 @@
 12. numpy matplotlib pillow install
 
     ``` pip isntall pillow matplotlib numpy```
+
+13. pytorch activate
+   ``` conda activate pytorch ```
